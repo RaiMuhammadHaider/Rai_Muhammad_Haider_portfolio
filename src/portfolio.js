@@ -26,14 +26,15 @@ const greeting = {
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   resumeLink:
     "upload Your googledrive link",
-  githubProfile: "https://github.com/RaiMuhammadHaider",
+  githubProfile: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
+  portfolio_repository: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
 };
 
 const socialMediaLinks = [
 
   {
     name: "Github",
-    link: "https://github.com/RaiMuhammadHaider",
+    link: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
     fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
     backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
   },

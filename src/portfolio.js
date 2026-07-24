@@ -25,7 +25,7 @@ const greeting = {
   subTitle:
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   resumeLink:
-    "https://drive.google.com/file/d/1bXRknv_h-XI_3CQ3SGPteGODtvEb7YvI/view?usp=sharing",
+    "upload Your googledrive link",
   githubProfile: "https://github.com/RaiMuhammadHaider",
 };
 
@@ -40,15 +40,10 @@ const socialMediaLinks = [
   {
     name: "LinkedIn",
     link: "https://www.linkedin.com/in/raimuahmmadhaider/",
-    fontAwesomeIcon: "fa-linkedin-in", // Reference https://fontawesome.com/icons/linkedin-in?style=brands
-    backgroundColor: "#0077B5", // Reference https://simpleicons.org/?q=linkedin
+    fontAwesomeIcon: "fa-linkedin-in", 
+    backgroundColor: "#0077B5", 
   },
-  // {
-  //   name: "YouTube",
-  //   link: "https://youtube.com/c/DevSense19",
-  //   fontAwesomeIcon: "fa-youtube", // Reference https://fontawesome.com/icons/youtube?style=brands
-  //   backgroundColor: "#FF0000", // Reference https://simpleicons.org/?q=youtube
-  // },
+
   {
     name: "Gmail",
     link: "mailto:raimuhammadalihaider@gmail.com",
@@ -347,7 +342,7 @@ const competitiveSites = {
       style: {
         color: "#1F8ACB",
       },
-      // profileLink: "http://codeforces.com/profile/layman_brother",
+    
     },
     {
       siteName: "Hackerearth",
@@ -355,7 +350,6 @@ const competitiveSites = {
       style: {
         color: "#323754",
       },
-      // profileLink: "https://www.hackerearth.com/@ashutosh391",
     },
     {
       siteName: "Kaggle",
@@ -363,7 +357,6 @@ const competitiveSites = {
       style: {
         color: "#20BEFF",
       },
-      // profileLink: "https://www.kaggle.com/laymanbrother",
     },
   ],
 };
@@ -383,19 +376,7 @@ const degrees = {
       ],
       website_link: "https://web.uaf.edu.pk/",
     },
-    // {
-    //   title: "Indiana University Bloomington",
-    //   subtitle: "M.S. in Computer Science",
-    //   logo_path: "iu_logo.png",
-    //   alt_name: "Indiana University Bloomington",
-    //   duration: "2021 - 2023",
-    //   descriptions: [
-    //     "⚡ I have taken varity of courses related to Artificial Intelligence which correspond to Explainable AI, Graph Machine Learning, Computer Vision etc.",
-    //     "⚡ Apart from this, I have also done research assistantship. As part of it, I have worked on creating new algorithms in Graph ML and Network Science.",
-    //     "⚡ During my time at university, I was also associated with multimedia department. As part of it, I have worked on some documentry films and interviews.",
-    //   ],
-    //   website_link: "https://www.indiana.edu/",
-    // },
+  
   ],
 };
 
@@ -433,7 +414,7 @@ const certifications = {
     //   subtitle: "- Alex Aklson",
     //   logo_path: "ibm_logo.png",
     //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/specialization/PLEAPCSJBZT5",
+    //     "",
     //   alt_name: "IBM",
     //   color_code: "#1F70C199",
     // },
@@ -442,7 +423,7 @@ const certifications = {
     //   subtitle: "- Kim Akers",
     //   logo_path: "microsoft_logo.png",
     //   certificate_link:
-    //     "https://drive.google.com/file/d/164zKCFOsI4vGqokc-Qj-e_D00kLDHIrG/view",
+    //     ",
     //   alt_name: "Microsoft",
     //   color_code: "#D83B0199",
     // },
@@ -451,7 +432,7 @@ const certifications = {
     //   subtitle: "- Romeo Kienzler",
     //   logo_path: "ibm_logo.png",
     //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/BH2T9BRU87BH",
+    //     """,
     //   alt_name: "IBM",
     //   color_code: "#1F70C199",
     // },
@@ -460,7 +441,7 @@ const certifications = {
     //   subtitle: "- GCP Training",
     //   logo_path: "google_logo.png",
     //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/5JZZM7TNQ2AV",
+    //     "",
     //   alt_name: "Google",
     //   color_code: "#0C9D5899",
     // },
@@ -469,7 +450,7 @@ const certifications = {
     //   subtitle: "- Laurence Moroney",
     //   logo_path: "deeplearning_ai_logo.png",
     //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/6T4DCUGNK8J8",
+    //     "",
     //   alt_name: "deeplearning.ai",
     //   color_code: "#00000099",
     // },
@@ -478,7 +459,7 @@ const certifications = {
     //   subtitle: "- Jogesh Muppala",
     //   logo_path: "coursera_logo.png",
     //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/certificate/NRANJA66Y2YA",
+    //     "",
     //   alt_name: "Coursera",
     //   color_code: "#2A73CC",
     // },
@@ -487,7 +468,7 @@ const certifications = {
     //   subtitle: "- Qwiklabs",
     //   logo_path: "gcp_logo.png",
     //   certificate_link:
-    //     "https://google.qwiklabs.com/public_profiles/e4d5a92b-faf6-4679-a70b-a9047c0cd750",
+    //     """,
     //   alt_name: "GCP",
     //   color_code: "#4285F499",
     // },
@@ -496,7 +477,7 @@ const certifications = {
     //   subtitle: "- Saurabh Mukhopadhyay",
     //   logo_path: "nptel_logo.png",
     //   certificate_link:
-    //     "https://drive.google.com/open?id=1z5ExD_QJVdU0slLkp8CBqSF3-C3g-ro_",
+    //     "",
     //   alt_name: "NPTEL",
     //   color_code: "#FFBB0099",
     // },
@@ -505,7 +486,7 @@ const certifications = {
     //   subtitle: "- Qwiklabs",
     //   logo_path: "gcp_logo.png",
     //   certificate_link:
-    //     "https://google.qwiklabs.com/public_profiles/5fab4b2d-be6f-408c-8dcb-6d3b58ecb4a2",
+    //     "",
     //   alt_name: "GCP",
     //   color_code: "#4285F499",
     // },

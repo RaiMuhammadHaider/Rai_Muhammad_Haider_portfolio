@@ -405,7 +405,7 @@ const certifications = {
     //   subtitle: "- GCP Training",
     //   logo_path: "google_logo.png",
     //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/specialization/EB4VJARK8647",
+    //     "",
     //   alt_name: "Google",
     //   color_code: "#0C9D5899",
     // },
@@ -519,7 +519,7 @@ const experience = {
         //    {
         //   title: "Frontend Engineer (React JS , Next JS)",
         //   company: "Intllicode Tech",
-        //   company_url: "https://www.tiktok.com/en/",
+        //   company_url: "",
         //   logo_path: "tiktok_logo.png",
         //   duration: "June 2023 - Present",
         //   location: "San Jose, CA, USA",
@@ -530,7 +530,7 @@ const experience = {
         // {
         //   title: "Associate AI Engineer",
         //   company: "Legato Health Technology",
-        //   company_url: "https://legatohealthtech.com/",
+        //   company_url: "",
         //   logo_path: "legato_logo.png",
         //   duration: "June 2020 - Aug 2021",
         //   location: "Hyderabad, Telangana",
@@ -541,7 +541,7 @@ const experience = {
         // {
         //   title: "Android and ML Developer",
         //   company: "Muffito Incorporation",
-        //   company_url: "https://www.linkedin.com/company/muffito-inc/about/",
+        //   company_url: "",
         //   logo_path: "muffito_logo.png",
         //   duration: "May 2018 - Oct 2018",
         //   location: "Pune, Maharashtra",

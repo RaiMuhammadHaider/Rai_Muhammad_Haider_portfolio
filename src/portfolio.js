@@ -25,7 +25,7 @@ const greeting = {
   subTitle:
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   resumeLink:
-    "upload Your googledrive link",
+    "https://drive.google.com/file/d/1pGqCIquG03QNh3vvMEn7TjIDYqSaZ_sP/view?usp=sharing",
   githubProfile: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
   portfolio_repository: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
 };

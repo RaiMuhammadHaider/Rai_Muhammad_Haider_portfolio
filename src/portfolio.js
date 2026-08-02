@@ -25,7 +25,7 @@ const greeting = {
   subTitle:
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   resumeLink:
-    "https://drive.google.com/file/d/1pGqCIquG03QNh3vvMEn7TjIDYqSaZ_sP/view?usp=sharing",
+    "https://drive.google.com/file/d/1VgivyWEGMvZjBIkajwdvVGus0AsiBXqa/view?usp=sharing",
   githubProfile: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
   portfolio_repository: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
 };
@@ -47,14 +47,14 @@ const socialMediaLinks = [
 
   {
     name: "Gmail",
-    link: "mailto:raimuhammadalihaider@gmail.com",
+    link: "mailto:raideploy@gmail.com",
     fontAwesomeIcon: "fa-google", // Reference https://fontawesome.com/icons/google?style=brands
     backgroundColor: "#D14836", // Reference https://simpleicons.org/?q=gmail
   },
   {
     name: "X-Twitter",
     link: "https://x.com/RaiMHaider",
-    fontAwesomeIcon: "fa-x-twitter", // Reference https://fontawesome.com/icons/x-twitter?f=brands&s=solid
+    fontAwesomeIcon: "fa-x-twitter",
     backgroundColor: "#000000", // Reference https://simpleicons.org/?q=x
   },
   {

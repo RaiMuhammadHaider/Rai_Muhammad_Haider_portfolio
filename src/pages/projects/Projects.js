@@ -16,12 +16,14 @@ import ProjectsData from "../../shared/opensource/projects.json";
 import "./Projects.css";
 import ProjectsImg from "./ProjectsImg";
 import FeaturedProjects from "../../components/featuredProjects/FeaturedProjects";
+import PageOrb from "../../components/hero3d/PageOrb";
 
 class Projects extends Component {
   render() {
     const theme = this.props.theme;
     return (
       <div className="projects-main">
+        <PageOrb variant="cubes" />
         <Header theme={theme} />
         <div className="basic-projects">
           <Fade bottom duration={2000} distance="40px">

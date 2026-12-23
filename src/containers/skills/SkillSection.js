@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 import "./Skills.css";
+import "./ServicesRedesign.css";
 import SoftwareSkill from "../../components/softwareSkills/SoftwareSkill";
 import { skills } from "../../portfolio";
 import { Fade } from "react-reveal";
@@ -18,47 +19,43 @@ function GetSkillSvg(props) {
   return <DesignImg theme={props.theme} />;
 }
 
+// Content lines start with a lightning emoji; the card draws its own accent instead.
+const cleanLine = (text) => text.replace(/^⚡\s*/, "");
+
 class SkillSection extends Component {
   render() {
     const theme = this.props.theme;
     return (
-      <div>
+      <div className="services-grid">
         {skills.data.map((skill, i) => {
           return (
-            <div key={i} className="skills-main-div">
-              <Fade left duration={2000}>
-                <div className="skills-image-div">
-                 
+            <Fade
+              bottom
+              duration={1200}
+              delay={i * 120}
+              distance="24px"
+              key={i}
+            >
+              <article className="service-card">
+                <div className="service-card-top">
+                  <span className="service-number">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <h2 className="service-title">{skill.title}</h2>
+                </div>
+                <div className="service-illustration">
                   <GetSkillSvg fileName={skill.fileName} theme={theme} />
                 </div>
-              </Fade>
-
-              <div className="skills-text-div">
-                <Fade right duration={1000}>
-                  <h1 className="skills-heading" style={{ color: theme.text }}>
-                    {skill.title}
-                  </h1>
-                </Fade>
-                <Fade right duration={1500}>
+                <div className="service-tools">
                   <SoftwareSkill logos={skill.softwareSkills} />
-                </Fade>
-                <Fade right duration={2000}>
-                  <div>
-                    {skill.skills.map((skillSentence, i) => {
-                      return (
-                        <p
-                          key={i}
-                          className="subTitle skills-text"
-                          style={{ color: theme.secondaryText }}
-                        >
-                          {skillSentence}
-                        </p>
-                      );
-                    })}
-                  </div>
-                </Fade>
-              </div>
-            </div>
+                </div>
+                <ul className="service-points">
+                  {skill.skills.map((line, idx) => (
+                    <li key={idx}>{cleanLine(line)}</li>
+                  ))}
+                </ul>
+              </article>
+            </Fade>
           );
         })}
       </div>

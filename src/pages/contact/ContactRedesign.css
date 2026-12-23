@@ -21,7 +21,7 @@
   box-sizing: border-box;
   padding: 64px 5% 72px;
   border-radius: 20px;
-  background-color: var(--bg);
+  background-color: rgba(11, 15, 25, 0.7);
   background-image: linear-gradient(
       rgba(148, 163, 184, 0.06) 1px,
       transparent 1px

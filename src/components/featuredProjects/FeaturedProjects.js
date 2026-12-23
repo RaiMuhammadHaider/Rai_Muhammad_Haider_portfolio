@@ -40,6 +40,22 @@ export default function FeaturedProjects() {
                 <span className="dot dot-green" />
                 <span className="featured-filename">{project.name}.ts</span>
               </div>
+              <div className="featured-preview" aria-hidden="true">
+                <div className="preview-bar">
+                  <span className="preview-url">{project.name}.app</span>
+                </div>
+                <div className="preview-screen">
+                  <span className="preview-block preview-hero" />
+                  <span className="preview-line" />
+                  <span className="preview-line short" />
+                  <div className="preview-grid">
+                    <span className="preview-tile" />
+                    <span className="preview-tile" />
+                    <span className="preview-tile" />
+                  </div>
+                </div>
+                <span className="preview-tag">Concept preview</span>
+              </div>
               <div className="featured-body">
                 <p className="featured-summary">
                   <span className="comment">{"// "}</span>

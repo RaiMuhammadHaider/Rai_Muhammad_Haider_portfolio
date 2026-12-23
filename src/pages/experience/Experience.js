@@ -7,6 +7,7 @@ import "./Experience.css";
 import { experience } from "../../portfolio.js";
 import { Fade } from "react-reveal";
 import ExperienceImg from "./ExperienceImg";
+import PageOrb from "../../components/hero3d/PageOrb";
 
 // const experience = {
 // 	title: "Experience",
@@ -149,6 +150,7 @@ class Experience extends Component {
     const theme = this.props.theme;
     return (
       <div className="experience-main">
+        <PageOrb variant="torus" />
         <Header theme={theme} />
         <div className="basic-experience">
           <Fade bottom duration={2000} distance="40px">

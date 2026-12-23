@@ -1,9 +1,11 @@
-import React from "react";
+import React, { Suspense } from "react";
 import "./Greeting.css";
 import "./HeroDark.css";
 import Button from "../../components/button/Button";
 import { greeting, socialMediaLinks } from "../../portfolio";
 import { Fade } from "react-reveal";
+
+const HeroOrb = React.lazy(() => import("../../components/hero3d/HeroOrb"));
 
 // Lines shown in the hero terminal. Every value comes from the content file.
 const terminalLines = [
@@ -18,7 +20,7 @@ const terminalLines = [
 ];
 
 const profileLinks = socialMediaLinks.filter((item) =>
-  ["Github", "LinkedIn"].includes(item.name)
+  ["Github", "LinkedIn", "Gmail"].includes(item.name)
 );
 
 function trackPointer(event) {
@@ -75,7 +77,7 @@ export default function Greeting(props) {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {item.name}
+                  {item.name === "Gmail" ? "Email" : item.name}
                 </a>
               ))}
             </div>
@@ -116,14 +118,9 @@ export default function Greeting(props) {
           </div>
 
           <div className="hero-cube-scene" aria-hidden="true">
-            <div className="hero-cube">
-              <span className="hero-cube-face face-front">{"</>"}</span>
-              <span className="hero-cube-face face-back">{"{ }"}</span>
-              <span className="hero-cube-face face-right">npm</span>
-              <span className="hero-cube-face face-left">API</span>
-              <span className="hero-cube-face face-top">SQL</span>
-              <span className="hero-cube-face face-bottom">React</span>
-            </div>
+            <Suspense fallback={null}>
+              <HeroOrb />
+            </Suspense>
           </div>
         </section>
 

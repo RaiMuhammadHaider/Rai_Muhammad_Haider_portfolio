@@ -10,6 +10,7 @@ import {
   socialMediaLinks,
   greeting,
 } from "../../portfolio.js";
+import PageOrb from "../../components/hero3d/PageOrb";
 
 const ContactData = contactPageData.contactSection;
 const blogSection = contactPageData.blogSection;
@@ -85,7 +86,7 @@ class Contact extends Component {
           message,
           from_name: "Portfolio Contact Form",
           replyto: email,
-          to: "raimuhammadalihaider@gmail.com",
+          to: "raideploy@gmail.com",
         }),
       });
 
@@ -132,6 +133,7 @@ class Contact extends Component {
 
     return (
       <div className="contact-main">
+        <PageOrb variant="gem" />
         <Header theme={theme} />
 
         <Fade bottom duration={1000} distance="30px">
@@ -257,6 +259,18 @@ class Contact extends Component {
 
         <Fade bottom duration={1000} distance="30px">
           <section className="contact-info-row">
+            <div className="contact-info-card">
+              <span className="contact-info-label">Email</span>
+              <p className="contact-info-value">
+                <a className="contact-info-link" href={emailLink}>
+                  raideploy@gmail.com
+                </a>
+              </p>
+              <p className="contact-info-value">
+                Write to me any time. I reply within 24 hours.
+              </p>
+            </div>
+
             <div className="contact-info-card">
               <span className="contact-info-label">Location</span>
               <p className="contact-info-value">{addressSection.subtitle}</p>

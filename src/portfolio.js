@@ -320,6 +320,50 @@ const skills = {
   ],
 };
 
+// Projects page: curated highlights. Facts come from each repository's description.
+const featuredProjects = [
+  {
+    name: "url-shortener-backend",
+    url: "https://github.com/RaiMuhammadHaider/url-shortener-backend",
+    summary: "A secure, scalable URL shortener API.",
+    stack: ["Node.js", "Express", "PostgreSQL", "Drizzle ORM"],
+    highlights: [
+      "Custom short codes and full CRUD for URLs",
+      "JWT authentication and input validation",
+    ],
+  },
+  {
+    name: "Textify_AI",
+    url: "https://github.com/RaiMuhammadHaider/Textify_AI",
+    summary: "An AI-powered writing SaaS built with modern full-stack tools.",
+    stack: ["JavaScript", "HTML", "CSS"],
+    highlights: [
+      "Generate, refine and improve written content",
+      "Intuitive, scalable platform design",
+    ],
+  },
+  {
+    name: "Netflix-Clone-in-React-JS",
+    url: "https://github.com/RaiMuhammadHaider/Netflix-Clone-in-React-JS",
+    summary: "A responsive streaming UI that browses movies and TV shows.",
+    stack: ["React.js", "TMDB API", "CSS"],
+    highlights: [
+      "Login and signup authentication",
+      "Dark mode and video trailer support",
+    ],
+  },
+  {
+    name: "fullstack-react-appwrite-blog",
+    url: "https://github.com/RaiMuhammadHaider/fullstack-react-appwrite-blog",
+    summary: "A blog application with post fetching and user accounts.",
+    stack: ["React.js", "Appwrite", "Tailwind CSS"],
+    highlights: [
+      "User authentication and post management",
+      "Responsive UI built with Tailwind CSS",
+    ],
+  },
+];
+
 // Education Page
 const competitiveSites = {
   competitiveSites: [
@@ -790,6 +834,7 @@ export {
   degrees,
   certifications,
   experience,
+  featuredProjects,
   projectsHeader,
   publicationsHeader,
   publications,

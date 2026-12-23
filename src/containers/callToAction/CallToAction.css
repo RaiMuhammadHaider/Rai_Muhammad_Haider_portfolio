@@ -1,0 +1,37 @@
+.cta-section {
+  margin: 60px auto 0;
+  padding: 56px 24px;
+  text-align: center;
+  border-radius: 24px;
+  width: 90%;
+  box-sizing: border-box;
+}
+
+.cta-title {
+  margin: 0;
+  font-size: 40px;
+  font-family: "Google Sans Bold";
+}
+
+.cta-text {
+  font-family: "Google Sans Medium";
+  margin: 14px auto 0;
+  max-width: 620px;
+  font-size: 19px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+  .cta-title {
+    font-size: 30px;
+  }
+}

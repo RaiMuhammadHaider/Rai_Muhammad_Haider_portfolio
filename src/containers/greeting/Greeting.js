@@ -17,6 +17,11 @@ export default function Greeting(props) {
               <h1 className="greeting-text" style={{ color: theme.text }}>
                 {greeting.title}
               </h1>
+              {greeting.role && (
+                <p className="greeting-role" style={{ color: theme.text }}>
+                  {greeting.role}
+                </p>
+              )}
               {greeting.nickname && (
                 <h2 className="greeting-nickname" style={{ color: theme.text }}>
                   ( {greeting.nickname} )
@@ -29,19 +34,21 @@ export default function Greeting(props) {
                 {greeting.subTitle}
               </p>
               <SocialMedia theme={theme} />
-              <div className="portfolio-repo-btn-div">
+              <div className="button-greeting-div">
                 <Button
-                  text="⭐ Star Me On Github"
+                  text="View Resume"
                   newTab={true}
-                  href={greeting.portfolio_repository}
+                  href={greeting.resumeLink}
                   theme={theme}
-                  className="portfolio-repo-btn"
+                  className="greeting-cta"
+                />
+                <Button
+                  text="Contact Me"
+                  href="/contact"
+                  theme={theme}
+                  className="greeting-cta"
                 />
               </div>
-              {/* <div className="button-greeting-div">
-              <Button text="Contact me" href="#contact" />
-              <Button text="See my resume" newTab={true} href={greeting.resumeLink} />
-            </div> */}
             </div>
           </div>
           <div className="greeting-image-div">
@@ -52,6 +59,25 @@ export default function Greeting(props) {
             <FeelingProud theme={theme} />
           </div>
         </div>
+        {greeting.highlights && (
+          <div className="greeting-highlights">
+            {greeting.highlights.map((item) => (
+              <div
+                className="highlight-card"
+                key={item.label}
+                style={{ backgroundColor: theme.highlight, color: theme.text }}
+              >
+                <span
+                  className="highlight-label"
+                  style={{ color: theme.secondaryText }}
+                >
+                  {item.label}
+                </span>
+                <span className="highlight-value">{item.value}</span>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </Fade>
   );

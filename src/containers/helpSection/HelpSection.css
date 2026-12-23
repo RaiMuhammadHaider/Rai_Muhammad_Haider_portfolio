@@ -1,0 +1,71 @@
+.help-section {
+  width: 90%;
+  margin: 40px auto 0;
+  padding: 40px 10px;
+  text-align: center;
+}
+
+.help-title {
+  font-size: 44px;
+  font-family: "Google Sans Bold";
+  margin: 0;
+}
+
+.help-intro {
+  font-family: "Google Sans Medium";
+  max-width: 680px;
+  margin: 12px auto 0;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.help-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 36px;
+  text-align: left;
+}
+
+.help-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 26px 22px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.help-number {
+  font-size: 14px;
+  font-family: "Google Sans Bold";
+  opacity: 0.6;
+}
+
+.help-card-title {
+  margin: 0;
+  font-size: 22px;
+  font-family: "Google Sans Bold";
+}
+
+.help-card-text {
+  font-family: "Google Sans Medium";
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .help-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .help-title {
+    font-size: 32px;
+  }
+  .help-grid {
+    grid-template-columns: 1fr;
+  }
+}

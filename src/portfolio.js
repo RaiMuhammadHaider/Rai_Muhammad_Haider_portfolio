@@ -2,7 +2,7 @@
 
 // Website related settings
 const settings = {
-  isSplash: true, // Change this to false if you don't want Splash screen.
+  isSplash: false, // Change this to true to show the 5-second splash screen first.
 };
 
 //SEO Related settings
@@ -21,13 +21,22 @@ const seo = {
 const greeting = {
   title: "Rai Muhammad Haider",
   logo_name: "RaiMuhammadHaider",
-  nickname: "Rai_brother",
+  nickname: "",
+  role: "Full Stack Developer · Frontend Engineer",
+  highlights: [
+    { label: "Latest role", value: "Frontend Engineer at IntelliCode Tech" },
+    { label: "Education", value: "BSCS, University of Agriculture Faisalabad" },
+    { label: "Open source", value: "GitHub contributor since 2019" },
+    {
+      label: "Core stack",
+      value: "React, Next.js, TypeScript, Node.js, PostgreSQL",
+    },
+  ],
   subTitle:
     "Full stack developer who builds production web apps with React, Next.js, TypeScript and NestJS. I take a feature from database and API to frontend and deployment, with tests and CI so it keeps working after release.",
   resumeLink:
     "https://drive.google.com/file/d/1VgivyWEGMvZjBIkajwdvVGus0AsiBXqa/view?usp=sharing",
-  githubProfile:
-    "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
+  githubProfile: "https://github.com/RaiMuhammadHaider",
   portfolio_repository:
     "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
 };
@@ -35,7 +44,7 @@ const greeting = {
 const socialMediaLinks = [
   {
     name: "Github",
-    link: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
+    link: "https://github.com/RaiMuhammadHaider",
     fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
     backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
   },
@@ -703,6 +712,44 @@ const contactPageData = {
   },
 };
 
+// Home page: how this person can help a visitor
+const howIHelp = {
+  intro:
+    "Tell me the problem. I'll help you pick the simplest reliable way to solve it, then build it and keep it running.",
+  items: [
+    {
+      number: "01",
+      title: "Full stack web apps",
+      text:
+        "From database and API to a fast, responsive React or Next.js frontend, delivered with tests and CI.",
+    },
+    {
+      number: "02",
+      title: "Backend and APIs",
+      text:
+        "Typed NestJS and Node.js services with PostgreSQL, input validation, migrations and security limits.",
+    },
+    {
+      number: "03",
+      title: "ML models in production",
+      text:
+        "Data science and deep learning work, taken from a trained model to a deployed service on cloud.",
+    },
+    {
+      number: "04",
+      title: "Cloud deployment",
+      text:
+        "Hosting, databases and data pipelines on AWS and GCP, set up so they are easy to run and change.",
+    },
+  ],
+};
+
+const callToAction = {
+  title: "Have a project or a role in mind?",
+  text:
+    "Send a short message with the problem and your timeline. I reply within 24 hours.",
+};
+
 export {
   settings,
   seo,
@@ -717,4 +764,6 @@ export {
   publicationsHeader,
   publications,
   contactPageData,
+  howIHelp,
+  callToAction,
 };

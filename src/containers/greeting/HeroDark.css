@@ -283,11 +283,111 @@
   }
 }
 
+/* 3D code cube: CSS only, floats behind the terminal's lower corner. */
+.hero-cube-scene {
+  position: absolute;
+  right: 3%;
+  bottom: 14%;
+  z-index: 0;
+  width: 150px;
+  height: 150px;
+  perspective: 700px;
+  pointer-events: none;
+}
+
+.hero-cube {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: cube-spin 16s linear infinite;
+}
+
+.hero-cube-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: #0b0f19;
+  background: rgba(34, 211, 238, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: inset 0 0 24px rgba(255, 255, 255, 0.25);
+  backface-visibility: visible;
+}
+
+.face-front {
+  transform: translateZ(75px);
+}
+.face-back {
+  transform: rotateY(180deg) translateZ(75px);
+  background: rgba(167, 139, 250, 0.85);
+}
+.face-right {
+  transform: rotateY(90deg) translateZ(75px);
+  background: rgba(52, 211, 153, 0.85);
+}
+.face-left {
+  transform: rotateY(-90deg) translateZ(75px);
+  background: rgba(251, 191, 36, 0.85);
+}
+.face-top {
+  transform: rotateX(90deg) translateZ(75px);
+  background: rgba(248, 113, 113, 0.85);
+}
+.face-bottom {
+  transform: rotateX(-90deg) translateZ(75px);
+  background: rgba(148, 163, 184, 0.85);
+}
+
+@keyframes cube-spin {
+  from {
+    transform: rotateX(-18deg) rotateY(0deg);
+  }
+  to {
+    transform: rotateX(-18deg) rotateY(360deg);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-cube-scene {
+    width: 110px;
+    height: 110px;
+    right: 4%;
+    bottom: -8%;
+  }
+  .face-front {
+    transform: translateZ(55px);
+  }
+  .face-back {
+    transform: rotateY(180deg) translateZ(55px);
+  }
+  .face-right {
+    transform: rotateY(90deg) translateZ(55px);
+  }
+  .face-left {
+    transform: rotateY(-90deg) translateZ(55px);
+  }
+  .face-top {
+    transform: rotateX(90deg) translateZ(55px);
+  }
+  .face-bottom {
+    transform: rotateX(-90deg) translateZ(55px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .term-command,
   .term-output,
   .prompt-cursor {
     opacity: 1;
     animation: none;
+  }
+  .hero-cube {
+    animation: none;
+    transform: rotateX(-18deg) rotateY(30deg);
   }
 }

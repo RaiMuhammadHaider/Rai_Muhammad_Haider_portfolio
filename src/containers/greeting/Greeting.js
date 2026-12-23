@@ -114,6 +114,17 @@ export default function Greeting(props) {
               </p>
             </div>
           </div>
+
+          <div className="hero-cube-scene" aria-hidden="true">
+            <div className="hero-cube">
+              <span className="hero-cube-face face-front">{"</>"}</span>
+              <span className="hero-cube-face face-back">{"{ }"}</span>
+              <span className="hero-cube-face face-right">npm</span>
+              <span className="hero-cube-face face-left">API</span>
+              <span className="hero-cube-face face-top">SQL</span>
+              <span className="hero-cube-face face-bottom">React</span>
+            </div>
+          </div>
         </section>
 
         {greeting.highlights && (

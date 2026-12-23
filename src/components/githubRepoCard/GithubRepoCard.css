@@ -1,9 +1,16 @@
 .repo-card-div {
-  color: rgb(88, 96, 105);
-  box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 30px -15px;
-  padding: 2rem;
-  cursor: pointer;
+  color: #cbd5e1;
+  background: #111827;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 12px;
+  padding: 1.25rem 1.4rem;
   flex: 1 1 25%;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.repo-card-div:hover {
+  transform: translateY(-3px);
+  border-color: rgba(34, 211, 238, 0.4);
 }
 .repo-card-div:hover {
   box-shadow: rgba(0, 0, 0, 0.2) 0px 20px 30px -10px;
@@ -49,9 +56,10 @@
 }
 
 .repo-name {
+  text-decoration: none;
   text-align: left;
-  color: rgb(36, 41, 46);
-  font-family: "Google Sans Regular";
+  color: #e2e8f0 !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   margin-bottom: 0.75rem;
   font-size: 25px;
   font-weight: 700;
@@ -119,4 +127,14 @@
   .repo-creation-date {
     font-size: 14px;
   }
+}
+
+/* Dark developer theme for the repository list */
+.repo-card-div .repo-description,
+.repo-card-div .repo-creation-date {
+  color: #94a3b8 !important;
+}
+
+.repo-card-div .repo-name {
+  color: #e2e8f0 !important;
 }

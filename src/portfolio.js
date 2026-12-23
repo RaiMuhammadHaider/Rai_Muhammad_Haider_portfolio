@@ -22,9 +22,9 @@ const greeting = {
   title: "Rai Muhammad Haider",
   logo_name: "RaiMuhammadHaider",
   nickname: "",
-  role: "Full Stack Developer · Frontend Engineer",
+  role: "Full Stack Developer",
   highlights: [
-    { label: "Latest role", value: "Frontend Engineer at IntelliCode Tech" },
+    { label: "Latest role", value: "Full Stack Developer at IntelliCode Tech" },
     { label: "Education", value: "BSCS, University of Agriculture Faisalabad" },
     { label: "Open source", value: "GitHub contributor since 2019" },
     {
@@ -320,6 +320,50 @@ const skills = {
   ],
 };
 
+// Projects page: curated highlights. Facts come from each repository's description.
+const featuredProjects = [
+  {
+    name: "url-shortener-backend",
+    url: "https://github.com/RaiMuhammadHaider/url-shortener-backend",
+    summary: "A secure, scalable URL shortener API.",
+    stack: ["Node.js", "Express", "PostgreSQL", "Drizzle ORM"],
+    highlights: [
+      "Custom short codes and full CRUD for URLs",
+      "JWT authentication and input validation",
+    ],
+  },
+  {
+    name: "Textify_AI",
+    url: "https://github.com/RaiMuhammadHaider/Textify_AI",
+    summary: "An AI-powered writing SaaS built with modern full-stack tools.",
+    stack: ["JavaScript", "HTML", "CSS"],
+    highlights: [
+      "Generate, refine and improve written content",
+      "Intuitive, scalable platform design",
+    ],
+  },
+  {
+    name: "Netflix-Clone-in-React-JS",
+    url: "https://github.com/RaiMuhammadHaider/Netflix-Clone-in-React-JS",
+    summary: "A responsive streaming UI that browses movies and TV shows.",
+    stack: ["React.js", "TMDB API", "CSS"],
+    highlights: [
+      "Login and signup authentication",
+      "Dark mode and video trailer support",
+    ],
+  },
+  {
+    name: "fullstack-react-appwrite-blog",
+    url: "https://github.com/RaiMuhammadHaider/fullstack-react-appwrite-blog",
+    summary: "A blog application with post fetching and user accounts.",
+    stack: ["React.js", "Appwrite", "Tailwind CSS"],
+    highlights: [
+      "User authentication and post management",
+      "Responsive UI built with Tailwind CSS",
+    ],
+  },
+];
+
 // Education Page
 const competitiveSites = {
   competitiveSites: [
@@ -503,24 +547,37 @@ const certifications = {
 };
 
 // Experience Page
+const experienceGlance = [
+  { label: "Current role", value: "Full Stack Developer at IntelliCode Tech" },
+  { label: "Experience", value: "Frontend work since January 2026" },
+  { label: "Open source", value: "Contributor since 2019" },
+  { label: "Community", value: "Google Developer Student Clubs" },
+];
+
 const experience = {
   title: "Experience",
   subtitle: "Work, Internship and Volunteership",
   description:
     "I am a frontend engineer who builds production web interfaces with React and Next.js, and I have built a complete backend service with NestJS, PostgreSQL and automated tests. Earlier I worked on machine learning projects, contributed to open source, and organised developer community events.",
   header_image_path: "experience.svg",
+  glance: experienceGlance,
   sections: [
     {
       title: "Work",
       work: true,
       experiences: [
         {
-          title: "Frontend Engineer (React JS , Next JS)",
+          title: "Full Stack Developer (React JS, Next JS)",
           company: "IntlliCode Tech",
           company_url: "https://intellicode.tech/",
           logo_path: "intellicode.jpg",
           duration: "April 2026 - July 2026",
           location: "Lahore, Pakistan",
+          highlights: [
+            "Build scalable React and Next.js applications for modern web products",
+            "Work on performance optimisation, state management and reusable component systems",
+            "Ship responsive interfaces with TypeScript and modern UI architecture",
+          ],
           description:
             "Building and optimizing scalable frontend applications for modern web products. Experience working with React, Next.js, TypeScript, and modern UI architectures. Working on responsive interfaces, performance optimization, state management, reusable component systems, and frontend development strategies.",
           color: "#000000",
@@ -581,6 +638,11 @@ const experience = {
           logo_path: "intellicode.jpg",
           duration: "January 2026 - April 2026",
           location: "Lahore, Pakistan",
+          highlights: [
+            "Built responsive, user-friendly web apps with React and modern JavaScript",
+            "Worked on API integration and reusable UI components",
+            "Worked on frontend performance optimisation and responsive design",
+          ],
           description:
             "Developing responsive and user-friendly web applications using modern frontend technologies. Experience working with React, JavaScript, HTML, CSS, and component-based UI development. Working on reusable components, API integration, responsive design, and frontend performance optimization.",
           color: "#000000",
@@ -597,6 +659,10 @@ const experience = {
           logo_path: "google_logo.png",
           duration: "Jul 2023 - Apr 2024",
           location: "Faisalabad, Pakistan",
+          highlights: [
+            "Took part in technical workshops, coding sessions and collaborative projects",
+            "Shared knowledge and built projects with the developer community",
+          ],
           description:
             "Collaborating with developers and students through Google Developer Student Clubs to explore modern technologies and software development. Experience participating in technical workshops, coding sessions, and collaborative projects. Working on web development, problem-solving, and sharing knowledge within the developer community.",
           color: "#4285F4",
@@ -608,6 +674,10 @@ const experience = {
           logo_path: "uaf-logo.png",
           duration: "Mar 2023 - Apr 2023",
           location: "Faisalabad, Pakistan",
+          highlights: [
+            "Helped organise student activities and university initiatives",
+            "Worked on teamwork, communication and leadership",
+          ],
           description:
             "Supporting student activities and university initiatives as a volunteer at the University of Agriculture Faisalabad. Experience collaborating with students, assisting in organizing events, and contributing to campus activities. Working on teamwork, communication, leadership, and community engagement.",
           color: "#D83B01",
@@ -620,6 +690,10 @@ const experience = {
           logo_path: "github_logo.png",
           duration: "July 2019 - PRESENT",
           location: "Work From Home",
+          highlights: [
+            "Open-source contributor since 2019",
+            "Bug fixes, feature requests and documentation for projects including TensorFlow, Uber, Facebook, Google, SymPy and Keras",
+          ],
           description:
             "I am actively contributing to many opensource projects. I have contributed to projects of organisations like Tensorflow, Uber, Facebook, Google, Sympy, Python, NVLabs, Fossasia, Netrack, Keras etc. These contributions include bug fixes, feature requests and formulating proper documentation for project.",
           color: "#181717",
@@ -760,6 +834,7 @@ export {
   degrees,
   certifications,
   experience,
+  featuredProjects,
   projectsHeader,
   publicationsHeader,
   publications,

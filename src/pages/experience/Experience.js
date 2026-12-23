@@ -7,6 +7,7 @@ import "./Experience.css";
 import { experience } from "../../portfolio.js";
 import { Fade } from "react-reveal";
 import ExperienceImg from "./ExperienceImg";
+import PageOrb from "../../components/hero3d/PageOrb";
 
 // const experience = {
 // 	title: "Experience",
@@ -149,6 +150,7 @@ class Experience extends Component {
     const theme = this.props.theme;
     return (
       <div className="experience-main">
+        <PageOrb variant="torus" />
         <Header theme={theme} />
         <div className="basic-experience">
           <Fade bottom duration={2000} distance="40px">
@@ -182,6 +184,23 @@ class Experience extends Component {
               </div>
             </div>
           </Fade>
+        </div>
+        <div className="experience-glance" aria-label="Experience at a glance">
+          {experience.glance.map((item) => (
+            <div
+              className="experience-glance-item"
+              key={item.label}
+              style={{ backgroundColor: theme.body, color: theme.text }}
+            >
+              <span
+                className="experience-glance-label"
+                style={{ color: theme.secondaryText }}
+              >
+                {item.label}
+              </span>
+              <span className="experience-glance-value">{item.value}</span>
+            </div>
+          ))}
         </div>
         <ExperienceAccordion sections={experience["sections"]} theme={theme} />
         <Footer theme={this.props.theme} onToggle={this.props.onToggle} />

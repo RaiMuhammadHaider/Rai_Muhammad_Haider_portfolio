@@ -1,0 +1,73 @@
+/* Decorative Three.js shapes behind page content. Each page has its own side and size.
+   They are fixed background layers, so they never move the header or the content. */
+.page-orb {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Soft edges: the canvas fades out so no square box shows. */
+.page-orb canvas {
+  -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+}
+
+/* Education: left, upper area, smallest, scrolls with the page */
+.page-orb--rings {
+  top: 110px;
+  left: -60px;
+  width: 300px;
+  height: 300px;
+  opacity: 0.6;
+}
+
+/* Experience: bottom right, fast spinning */
+.page-orb--torus {
+  bottom: -130px;
+  right: -150px;
+  width: 380px;
+  height: 380px;
+  opacity: 0.35;
+}
+
+/* Projects: left, middle of the screen, gently floating */
+.page-orb--cubes {
+  top: 42%;
+  left: -80px;
+  width: 240px;
+  height: 240px;
+  opacity: 0.45;
+}
+
+/* Contact: centre right, behind the form, breathing */
+.page-orb--gem {
+  top: 90px;
+  right: 22%;
+  width: 300px;
+  height: 300px;
+  opacity: 0.4;
+}
+
+@media (max-width: 768px) {
+  .page-orb {
+    width: 220px !important;
+    height: 220px !important;
+    opacity: 0.3 !important;
+  }
+  .page-orb--rings {
+    top: 90px;
+    left: -70px;
+  }
+  .page-orb--torus {
+    bottom: -40px;
+    right: -60px;
+  }
+  .page-orb--cubes {
+    top: 50%;
+    left: -70px;
+  }
+  .page-orb--gem {
+    top: 70px;
+    right: -40px;
+  }
+}

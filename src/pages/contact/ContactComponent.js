@@ -2,18 +2,26 @@ import React, { Component } from "react";
 import Header from "../../components/header/Header";
 import Footer from "../../components/footer/Footer";
 import TopButton from "../../components/topButton/TopButton";
-import SocialMedia from "../../components/socialMedia/SocialMedia";
-import Button from "../../components/button/Button";
-import BlogsImg from "./BlogsImg";
-import AddressImg from "./AddressImg";
 import { Fade } from "react-reveal";
 import "./ContactComponent.css";
-import { contactPageData } from "../../portfolio.js";
+import "./ContactRedesign.css";
+import {
+  contactPageData,
+  socialMediaLinks,
+  greeting,
+} from "../../portfolio.js";
+import PageOrb from "../../components/hero3d/PageOrb";
 
 const ContactData = contactPageData.contactSection;
 const blogSection = contactPageData.blogSection;
 const addressSection = contactPageData.addressSection;
-const phoneSection = contactPageData.phoneSection;
+
+const findLink = (name) =>
+  socialMediaLinks.find((item) => item.name === name)?.link;
+
+const emailLink = findLink("Gmail");
+const linkedInLink = findLink("LinkedIn");
+const githubLink = findLink("Github");
 
 class Contact extends Component {
   constructor(props) {
@@ -78,7 +86,7 @@ class Contact extends Component {
           message,
           from_name: "Portfolio Contact Form",
           replyto: email,
-          to: "raimuhammadalihaider@gmail.com",
+          to: "raideploy@gmail.com",
         }),
       });
 
@@ -125,206 +133,176 @@ class Contact extends Component {
 
     return (
       <div className="contact-main">
+        <PageOrb variant="gem" />
         <Header theme={theme} />
-        <div className="basic-contact">
-          <Fade bottom duration={1000} distance="40px">
-            <div className="contact-heading-div">
-              <div className="contact-heading-img-div">
-                <img
-                  src={require(`../../assets/images/${ContactData["profile_image_path"]}`)}
-                  alt=""
-                />
-              </div>
-              <div className="contact-heading-text-div">
-                <h1
-                  className="contact-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {ContactData["title"]}
-                </h1>
-                <p
-                  className="contact-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {ContactData["description"]}
-                </p>
-                <SocialMedia theme={theme} />
-                <div className="resume-btn-div">
-                  <Button
-                    text="See My Resume"
-                    href="/resume"
-                    theme={theme}
-                  />
-                </div>
-              </div>
-            </div>
-          </Fade>
-          <Fade bottom duration={1000} distance="40px">
-            <div className="blog-heading-div">
-              <div className="blog-heading-text-div">
-                <h1 className="blog-heading-text" style={{ color: theme.text }}>
-                  {blogSection["title"]}
-                </h1>
-                <p
-                  className="blog-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {blogSection["subtitle"]}
-                </p>
-                <div className="blogsite-btn-div">
-                  <Button
-                    text="Visit My Blogsite"
-                    newTab={true}
-                    href={blogSection.link}
-                    theme={theme}
-                  />
-                </div>
-              </div>
-              <div className="blog-heading-img-div">
-                {/* <img
-											src={require(`../../assets/images/${blogSection["avatar_image_path"]}`)}
-											alt=""
-										/> */}
-                <BlogsImg theme={theme} />
-              </div>
-            </div>
-          </Fade>
-          <Fade bottom duration={1000} distance="40px">
-            <div className="address-heading-div">
-              <div className="contact-heading-img-div">
-                {/* <img
-											src={require(`../../assets/images/${addressSection["avatar_image_path"]}`)}
-											alt=""
-										/> */}
-                <AddressImg theme={theme} />
-              </div>
-              <div className="address-heading-text-div">
-                <h1
-                  className="address-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {addressSection["title"]}
-                </h1>
-                <p
-                  className="contact-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {addressSection["subtitle"]}
-                </p>
-                <h1
-                  className="address-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {phoneSection["title"]}
-                </h1>
-                <p
-                  className="contact-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {phoneSection["subtitle"]}
-                </p>
-                <div className="address-btn-div">
-                  <Button
-                    text="Visit on Google Maps"
-                    newTab={true}
-                    href={addressSection.location_map_link}
-                    theme={theme}
-                  />
-                </div>
-              </div>
-            </div>
-          </Fade>
-          <Fade bottom duration={1000} distance="40px">
-            <div className="contact-form-section">
-              <div className="contact-form-inner">
-                <h1 className="contact-form-title" style={{ color: theme.text }}>
-                  Contact Us
-                </h1>
-                <p
-                  className="contact-form-subtitle subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  Send a quick message and I’ll get back to you as soon as possible.
-                </p>
-                <form className="contact-form" onSubmit={this.handleSubmit}>
-                  <div className="contact-form-grid">
-                    <label className="contact-field">
-                      <span>Name</span>
-                      <input
-                        type="text"
-                        name="name"
-                        value={name}
-                        onChange={this.handleChange}
-                        required
-                        placeholder="Your name"
-                      />
-                    </label>
-                    <label className="contact-field">
-                      <span>Email</span>
-                      <input
-                        type="email"
-                        name="email"
-                        value={email}
-                        onChange={this.handleChange}
-                        required
-                        placeholder="you@example.com"
-                      />
-                    </label>
-                    <label className="contact-field contact-field-full">
-                      <span>Subject</span>
-                      <input
-                        type="text"
-                        name="subject"
-                        value={subject}
-                        onChange={this.handleChange}
-                        required
-                        placeholder="How can I help?"
-                      />
-                    </label>
-                    <label className="contact-field contact-field-full">
-                      <span>Message</span>
-                      <textarea
-                        name="message"
-                        value={message}
-                        onChange={this.handleChange}
-                        required
-                        rows="6"
-                        placeholder="Write your message here"
-                      />
-                    </label>
-                  </div>
 
-                  {successMessage && (
-                    <div className="contact-form-status success-message">
-                      {successMessage}
-                    </div>
-                  )}
+        <Fade bottom duration={1000} distance="30px">
+          <section className="contact-hero">
+            <div className="contact-hero-copy">
+              <p className="contact-eyebrow">
+                <span className="contact-eyebrow-symbol">$</span> send --to rai
+              </p>
+              <h1 className="contact-hero-title">{ContactData.title}</h1>
+              <p className="contact-hero-text">{ContactData.description}</p>
 
-                  {errorMessage && (
-                    <div className="contact-form-status error-message">
-                      {errorMessage}
-                    </div>
-                  )}
-
-                  <div className="contact-form-actions">
-                    <button
-                      type="submit"
-                      className="contact-submit-btn"
-                      disabled={isSubmitting}
-                      style={{
-                        color: theme.body,
-                        backgroundColor: theme.text,
-                        border: `solid 1px ${theme.text}`,
-                      }}
-                    >
-                      {isSubmitting ? "Sending..." : "Send Message"}
-                    </button>
-                  </div>
-                </form>
+              <div className="contact-quick-links">
+                {emailLink && (
+                  <a className="contact-quick primary" href={emailLink}>
+                    Email me
+                  </a>
+                )}
+                {linkedInLink && (
+                  <a
+                    className="contact-quick"
+                    href={linkedInLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    LinkedIn
+                  </a>
+                )}
+                {githubLink && (
+                  <a
+                    className="contact-quick"
+                    href={githubLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+                )}
+                <a
+                  className="contact-quick"
+                  href={greeting.resumeLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Resume
+                </a>
               </div>
             </div>
-          </Fade>
-        </div>
+
+            <form className="contact-card" onSubmit={this.handleSubmit}>
+              <h2 className="contact-card-title">Send a message</h2>
+              <p className="contact-card-subtitle">
+                I usually reply within 24 hours.
+              </p>
+
+              <div className="contact-form-grid">
+                <label className="contact-field">
+                  <span>Name</span>
+                  <input
+                    type="text"
+                    name="name"
+                    value={name}
+                    onChange={this.handleChange}
+                    required
+                    autoComplete="name"
+                    placeholder="Your name"
+                  />
+                </label>
+                <label className="contact-field">
+                  <span>Email</span>
+                  <input
+                    type="email"
+                    name="email"
+                    value={email}
+                    onChange={this.handleChange}
+                    required
+                    autoComplete="email"
+                    placeholder="you@example.com"
+                  />
+                </label>
+                <label className="contact-field contact-field-full">
+                  <span>Subject</span>
+                  <input
+                    type="text"
+                    name="subject"
+                    value={subject}
+                    onChange={this.handleChange}
+                    required
+                    placeholder="What is the project or role?"
+                  />
+                </label>
+                <label className="contact-field contact-field-full">
+                  <span>Message</span>
+                  <textarea
+                    name="message"
+                    value={message}
+                    onChange={this.handleChange}
+                    required
+                    rows="5"
+                    placeholder="Share the problem, your timeline and any links."
+                  />
+                </label>
+              </div>
+
+              <div role="status" aria-live="polite">
+                {successMessage && (
+                  <p className="contact-status success">{successMessage}</p>
+                )}
+                {errorMessage && (
+                  <p className="contact-status error">{errorMessage}</p>
+                )}
+              </div>
+
+              <button
+                type="submit"
+                className="contact-submit"
+                disabled={isSubmitting}
+              >
+                {isSubmitting ? "Sending…" : "Send message →"}
+              </button>
+            </form>
+          </section>
+        </Fade>
+
+        <Fade bottom duration={1000} distance="30px">
+          <section className="contact-info-row">
+            <div className="contact-info-card">
+              <span className="contact-info-label">Email</span>
+              <p className="contact-info-value">
+                <a className="contact-info-link" href={emailLink}>
+                  raideploy@gmail.com
+                </a>
+              </p>
+              <p className="contact-info-value">
+                Write to me any time. I reply within 24 hours.
+              </p>
+            </div>
+
+            <div className="contact-info-card">
+              <span className="contact-info-label">Location</span>
+              <p className="contact-info-value">{addressSection.subtitle}</p>
+              {addressSection.location_map_link && (
+                <a
+                  className="contact-info-link"
+                  href={addressSection.location_map_link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Google Maps →
+                </a>
+              )}
+            </div>
+
+            {blogSection.link && (
+              <div className="contact-info-card">
+                <span className="contact-info-label">{blogSection.title}</span>
+                <p className="contact-info-value">{blogSection.subtitle}</p>
+                <a
+                  className="contact-info-link"
+                  href={blogSection.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visit my blog →
+                </a>
+              </div>
+            )}
+          </section>
+        </Fade>
+
         <Footer theme={this.props.theme} onToggle={this.props.onToggle} />
         <TopButton theme={this.props.theme} />
       </div>

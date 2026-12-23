@@ -195,4 +195,19 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const chosenTheme = blueTheme;
+// Site-wide dark developer theme: deep slate surfaces, cyan and violet accents.
+export const darkTheme = {
+  body: "#0b0f19",
+  text: "#e2e8f0",
+  expTxtColor: "#cbd5e1",
+  highlight: "#111827",
+  dark: "#f8fafc",
+  secondaryText: "#94a3b8",
+  imageHighlight: "#22d3ee",
+  compImgHighlight: "#1e293b",
+  jacketColor: "#a78bfa",
+  headerColor: "#22d3ee33",
+  splashBg: "#0b0f19",
+};
+
+export const chosenTheme = darkTheme;

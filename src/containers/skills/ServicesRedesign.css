@@ -1,0 +1,106 @@
+/* "What I Do" as a dark two-column grid of service cards. */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  width: 90%;
+  max-width: 1120px;
+  margin: 30px auto 0;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #111827;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  text-align: left;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(34, 211, 238, 0.45);
+}
+
+.service-card-top {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.service-number {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14px;
+  color: #22d3ee;
+}
+
+.service-title {
+  margin: 0;
+  font-family: "Google Sans Bold", system-ui, sans-serif;
+  font-size: 26px;
+  color: #e2e8f0;
+}
+
+.service-illustration {
+  height: 190px;
+  border-radius: 12px;
+  background: radial-gradient(
+      circle at 50% 0%,
+      rgba(34, 211, 238, 0.12),
+      transparent 70%
+    ),
+    #0b1220;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.service-illustration > * {
+  max-height: 100%;
+  width: auto;
+}
+
+.service-tools {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.service-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.service-points li {
+  position: relative;
+  padding-left: 22px;
+  font-family: "Google Sans Regular", system-ui, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #94a3b8;
+}
+
+.service-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: linear-gradient(135deg, #22d3ee, #a78bfa);
+}
+
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -778,7 +778,7 @@ const contactPageData = {
     postalCode: "55300",
     streetAddress: "Habib Abad",
     avatar_image_path: "address_image.svg",
-    location_map_link: "https://maps.app.goo.gl/mNdstLyvGVaG4Bkd8",
+    location_map_link: "https://share.google/esR36EJyoctajtdUJ",
   },
   phoneSection: {
     title: "",

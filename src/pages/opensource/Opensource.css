@@ -1,3 +1,38 @@
 .opensource-main {
   width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@media (max-width: 768px) {
+  .organizations-header-div {
+    padding: 0 12px;
+  }
+}
+
+/* Small phones: keep every Open Source item inside the screen and let long text wrap. */
+@media (max-width: 480px) {
+  .opensource-main * {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .opensource-main a,
+  .opensource-main p,
+  .opensource-main span {
+    overflow-wrap: anywhere;
+  }
+  .opensource-main a {
+    display: inline-block;
+    max-width: 100%;
+  }
+  .opensource-main ul,
+  .opensource-main ol {
+    margin-left: 0;
+    padding-left: 12px;
+  }
+  .opensource-main table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+  }
 }

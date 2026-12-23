@@ -7,13 +7,13 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Rai Muhammad Haider's Portfolio",
+  title: "Rai Muhammad Haider | Full Stack Developer",
   description:
-    "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
+    "Full stack developer building web apps with React, Next.js, TypeScript and NestJS, plus cloud and machine learning work. Rai Muhammad Haider's portfolio.",
   og: {
-    title: "Rai Muhammad Haider Portfolio",
+    title: "Rai Muhammad Haider | Full Stack Developer",
     type: "website",
-    url: "",//website url
+    url: "https://raimhaider.vercel.app",
   },
 };
 
@@ -23,15 +23,16 @@ const greeting = {
   logo_name: "RaiMuhammadHaider",
   nickname: "Rai_brother",
   subTitle:
-    "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
+    "Full stack developer who builds production web apps with React, Next.js, TypeScript and NestJS. I take a feature from database and API to frontend and deployment, with tests and CI so it keeps working after release.",
   resumeLink:
     "https://drive.google.com/file/d/1VgivyWEGMvZjBIkajwdvVGus0AsiBXqa/view?usp=sharing",
-  githubProfile: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
-  portfolio_repository: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
+  githubProfile:
+    "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
+  portfolio_repository:
+    "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
 };
 
 const socialMediaLinks = [
-
   {
     name: "Github",
     link: "https://github.com/RaiMuhammadHaider/Rai_Muhammad_Haider_portfolio",
@@ -41,8 +42,8 @@ const socialMediaLinks = [
   {
     name: "LinkedIn",
     link: "https://www.linkedin.com/in/raimuahmmadhaider/",
-    fontAwesomeIcon: "fa-linkedin-in", 
-    backgroundColor: "#0077B5", 
+    fontAwesomeIcon: "fa-linkedin-in",
+    backgroundColor: "#0077B5",
   },
 
   {
@@ -343,7 +344,6 @@ const competitiveSites = {
       style: {
         color: "#1F8ACB",
       },
-    
     },
     {
       siteName: "Hackerearth",
@@ -368,7 +368,7 @@ const degrees = {
       title: "University of Agriculture, Faisalabad",
       subtitle: "Bachelor of Science in Computer Science (BSCS)",
       logo_path: "uaf-logo.png",
-      alt_name: "IIITDM Kurnool",
+      alt_name: "University of Agriculture, Faisalabad",
       duration: "2022 - 2026",
       descriptions: [
         "⚡ I have studied basic software engineering subjects like DS, Algorithms, DBMS, OS, CA, AI etc.",
@@ -377,7 +377,6 @@ const degrees = {
       ],
       website_link: "https://web.uaf.edu.pk/",
     },
-  
   ],
 };
 
@@ -499,7 +498,7 @@ const experience = {
   title: "Experience",
   subtitle: "Work, Internship and Volunteership",
   description:
-    "I have worked with many evolving startups as ML and DL Developer, Designer and Software Architect. I have also worked with some well established companies mostly as AI Developer. I love organising events and that is why I am also involved with many opensource communities as a representative.",
+    "I am a frontend engineer who builds production web interfaces with React and Next.js, and I have built a complete backend service with NestJS, PostgreSQL and automated tests. Earlier I worked on machine learning projects, contributed to open source, and organised developer community events.",
   header_image_path: "experience.svg",
   sections: [
     {
@@ -577,7 +576,6 @@ const experience = {
             "Developing responsive and user-friendly web applications using modern frontend technologies. Experience working with React, JavaScript, HTML, CSS, and component-based UI development. Working on reusable components, API integration, responsive design, and frontend performance optimization.",
           color: "#000000",
         },
-  
       ],
     },
     {
@@ -605,7 +603,7 @@ const experience = {
             "Supporting student activities and university initiatives as a volunteer at the University of Agriculture Faisalabad. Experience collaborating with students, assisting in organizing events, and contributing to campus activities. Working on teamwork, communication, leadership, and community engagement.",
           color: "#D83B01",
         },
-    
+
         {
           title: "Developer Program Member",
           company: "Github",
@@ -626,7 +624,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects makes use of vast variety of latest technology tools. My best experience is to create Data Science projects and deploy them to web applications using cloud infrastructure.",
+    "Full stack and backend projects built to production standards: typed APIs, database migrations, automated tests, CI and cloud storage. I also work on data science and machine learning.",
   avatar_image_path: "projects_image.svg",
 };
 
@@ -689,17 +687,16 @@ const contactPageData = {
   //   location_map_link: "https://maps.app.goo.gl/NvYZqa34Wye4tpS17",
   // },
   addressSection: {
-  title: "Address",
-  subtitle: "Habib Abad, Near Pattoki, District Kasur, Punjab, Pakistan",
-  locality: "Habib Abad",
-  country: "Pakistan",
-  region: "Punjab",
-  postalCode: "55300",
-  streetAddress: "Habib Abad",
-  avatar_image_path: "address_image.svg",
-  location_map_link:
-    "https://maps.app.goo.gl/mNdstLyvGVaG4Bkd8",
-},
+    title: "Address",
+    subtitle: "Habib Abad, Near Pattoki, District Kasur, Punjab, Pakistan",
+    locality: "Habib Abad",
+    country: "Pakistan",
+    region: "Punjab",
+    postalCode: "55300",
+    streetAddress: "Habib Abad",
+    avatar_image_path: "address_image.svg",
+    location_map_link: "https://maps.app.goo.gl/mNdstLyvGVaG4Bkd8",
+  },
   phoneSection: {
     title: "",
     subtitle: "",

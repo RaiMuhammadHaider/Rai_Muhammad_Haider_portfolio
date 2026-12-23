@@ -71,3 +71,11 @@ body {
   scrollbar-width: thin;
   scrollbar-color: var(--scrollbar-color) transparent;
 }
+/* Phones: keep the whole page inside the screen width so no section pushes it sideways. */
+@media (max-width: 480px) {
+  #root {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: clip;
+  }
+}

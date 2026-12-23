@@ -112,13 +112,13 @@
 
 @media (max-width: 768px) {
   .floating-whatsapp {
-    right: 16px;
-    bottom: 80px;
+    right: 10px;
+    bottom: 64px;
   }
   .floating-whatsapp-btn {
-    width: 54px;
-    height: 54px;
-    font-size: 27px;
+    width: 46px;
+    height: 46px;
+    font-size: 23px;
   }
   /* Touch screens have no hover, so the tooltip stays hidden there. */
   .floating-whatsapp-tip {

@@ -8,6 +8,8 @@
 }
 
 .header ul {
+  box-sizing: border-box;
+  max-width: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -139,5 +141,17 @@
   }
   .header .menu-icon {
     display: none;
+  }
+}
+/* Very small phones (320px wide): keep the logo inside the screen. */
+@media (max-width: 360px) {
+  .header .logo {
+    font-size: 1em;
+    max-width: 100%;
+  }
+  .header .logo-name {
+    padding: 0 4px;
+    white-space: normal;
+    word-break: break-word;
   }
 }

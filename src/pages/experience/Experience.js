@@ -183,6 +183,23 @@ class Experience extends Component {
             </div>
           </Fade>
         </div>
+        <div className="experience-glance" aria-label="Experience at a glance">
+          {experience.glance.map((item) => (
+            <div
+              className="experience-glance-item"
+              key={item.label}
+              style={{ backgroundColor: theme.body, color: theme.text }}
+            >
+              <span
+                className="experience-glance-label"
+                style={{ color: theme.secondaryText }}
+              >
+                {item.label}
+              </span>
+              <span className="experience-glance-value">{item.value}</span>
+            </div>
+          ))}
+        </div>
         <ExperienceAccordion sections={experience["sections"]} theme={theme} />
         <Footer theme={this.props.theme} onToggle={this.props.onToggle} />
         <TopButton theme={this.props.theme} />

@@ -1,13 +1,24 @@
 .experience-accord {
-  margin: 50px;
+  width: 90%;
+  max-width: 960px;
+  margin: 20px auto 40px;
 }
 
-.accord-panel {
-  font-family: "Google Sans Regular";
+.experience-section {
+  margin-top: 40px;
+}
+
+.experience-section-title {
+  font-family: "Google Sans Bold";
+  font-size: 30px;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #0e6ba8;
+  display: inline-block;
 }
 
 @media (max-width: 768px) {
-  .experience-accord {
-    margin: 20px;
+  .experience-section-title {
+    font-size: 24px;
   }
 }

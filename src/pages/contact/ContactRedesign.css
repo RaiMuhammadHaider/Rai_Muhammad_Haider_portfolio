@@ -1,5 +1,6 @@
 /* Dark contact page: details and form first, matching the home page hero. */
 .contact-main {
+  overflow-x: hidden;
   --bg: #0b0f19;
   --panel: #111827;
   --line: rgba(148, 163, 184, 0.2);
@@ -15,7 +16,7 @@
   position: relative;
   width: 100%;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 48px;
   align-items: start;
   box-sizing: border-box;
@@ -265,7 +266,7 @@
 
 @media (max-width: 900px) {
   .contact-hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 36px;
     padding: 48px 5% 56px;
   }
@@ -276,7 +277,17 @@
 
 @media (max-width: 560px) {
   .contact-form-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact-hero > * {
+    min-width: 0;
+  }
+  .contact-quick-links {
+    flex-wrap: wrap;
+  }
+  .contact-info-row {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
   }
   .contact-card {
     padding: 22px 18px;
